@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>
+      Objects
+    </title>
+  </head>
+  <body>
+
+    <script>
+      // let product={
+      //   name:'t-shirt',
+      //   price:2000
+      // };
+      // console.log(product);
+      // console.log(product.name);
+      // console.log(product.price);
+
+      // product.name='jeans';
+      // console.log(product);
+
+      // product.size=36;
+      // console.log(product);
+
+      // delete product.size;
+      // console.log(product);
+
+      let student={
+        name:'Devank Vats',
+        age:19,
+        Branch:'IT',
+        ['Y-O-P']:2026,
+        Address:{
+          ['H.N.']:121,
+          street:'Budhana Road',
+          City:'Shamli',
+          pincode:247776
+        },
+        fun:function fun1(){
+          console.log('function inside object');
+        }
+
+      };
+       
+      //we can put anything inside object
+      console.log(student);
+      //2nd method to access element of object
+      // console.log(student['Y-O-P']);//2026
+      // console.log(student.Address);//{H.N.: 121, street: 'Budhana Road', City: 'Shamli', pincode: 247776}
+      // console.log(student.Address.City);//Shamli
+      // console.log(student.Address['H.N.']);//121
+      // console.log(student.pincode);//undefines
+      // console.log(student.fun);
+      // student.fun();
+
+      //JSON similar to javascript object but has less features but does'nt supports functions and single quotes.
+      // JSON is more universal as it is understood by almost all lnguages.
+      // we use JSON. WHEN;
+      //1. we send data between 2 computers 
+      //2. it is also used to store data
+//stringfy() is used to convert JS object to JSON
+       console.log(JSON.stringify(student));
+
+      //parse() converts JSON string into JS object
+       const jsonString=JSON.stringify(student);
+       console.log(JSON.parse(jsonString));
+
+      // const object1={
+      //   name:'t-shirt',
+      //   price:799
+      // };
+
+      //const name=object1.name;
+      //shortcut
+      // const {name}=object1;
+      // console.log(name);
+      // const {name,price}=object1;
+      // console.log(name,price);
+    </script>
+  </body>
+</html>

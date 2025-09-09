@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>
+      Advanced Functions
+    </title>
+  </head>
+  <body>
+    <button onclick="" class="js-button">Click</button>
+    
+    
+
+
+     <script>
+      /*
+      // we can also store function in a variable. a function is also a valye.
+      let greeting=function (){ //AnonyMous funtion=> function without name
+        console.log('Namaste');
+      }
+      console.log(typeof greeting);
+      greeting();//since greeting is a variable storing function, we can call it like a function.
+
+      // we can also store a function in a object and call it like a method
+      let myObject={
+        name:'devank',
+        fun: function (){
+          console.log('kasa kaye mandali');
+        }
+      }
+      myObject.fun();
+
+      //paas by value
+      function printName(param){
+        console.log(param);
+      }
+      printName('devank');
+
+      // we can also paas function as an parameter
+      function treat(para){
+        para()
+
+      }
+      treat(function(){
+        console.log('party to banti hai');
+      })
+        */
+
+       // 1. setTimeout(function(),time in ms) => it is a built in function in js. 
+       // it takes 2 parameters (a). a function that we want to run in future (b). time in miliseconds note=> 1000ms=1s.
+       // it is asynchronous=>it means computer won't wait for exectuion of this line after calling it will execute the next statement.
+      // e.g setTimeout(fun1(),3000) => this means fun1() will be displayed after 3s.
+      // ADVANTAGES OF ASYNCHRONOUS=> wont block the code for 3 seconds, it will sets the timer, and moved upto next statement
+      
+      //SYNCHRONOUS CODE=>wil wait for one line to finish before moving to next line
+      
+      
+      //  setTimeout(function(){
+      //   console.log('namaste')
+      //  },3000);
+      //  console.log('hello');
+
+       //2. setInterval(function(),time in ms)=> it will exexute function continoulsy after fixed time-frame
+      //  setInterval(function(){
+      //   console.log('interval')
+      //  },3000)// it will execute function after each 3s function
+
+
+      // // ARROW FUNCTION
+      // const arrowFunction=()=>{
+      //   console.log('inside arrow functon');
+      // }
+      // arrowFunction();
+      // //short-hand notation for parameter
+      // const addParam= param=>{
+      //   console.log(param+1);
+      // }
+      // addParam(2);
+      // //one line inplementation
+      // const add=()=> 2+3;
+      // console.log(add());
+
+
+      // addEventListener:=>  its a method used in place of onclick ,it takes two parameters a)event b) function
+      // addEventListener*=(event,function);
+      // we can add multile eventListeners for same event
+      // we can remove eventListeners
+
+      // const buttonElem=document.querySelector('.js-button');
+      // const eventListener=()=>{
+      //   console.log('click1');
+      // }
+      // // first eventListsner
+      // buttonElem.addEventListener('click',eventListener);
+
+      // //removing eventListener
+      // buttonElem.removeEventListener('click',eventListener);
+
+      // //second eventListener
+      // buttonElem.addEventListener('click',()=>{
+      //   console.log('click2');
+      // })
+
+      //filter Method=> filter(function())=> it is used to wipe-out negative numbers from an array
+      // console.log([1,-5,2].filter((value,index)=>{
+      //   return value>=0;
+      // }));
+
+      // map tranforms an array into another array based on the return value
+      //map(function())=> creates a new array,whatever we return adds to the new array
+      console.log([1,2,3].map((value,index)=>{
+        return value*2;
+      }));
+      //short-hand property for map
+      console.log([1,2,3].map(value=> value*2));
+
+      //CLOSURE
+      // a) if a function has access to a value, it will always have access to that value.
+      // b) value gets packaged together(enclosed) with the function
+
+
+      //Main theme of javascript
+      // a). save the Data.
+      // b). generate the HTML
+      // c). make it interactive
+
+
+      
+      
+
+
+
+
+
+
+    </script>
+  </body>
+</html>

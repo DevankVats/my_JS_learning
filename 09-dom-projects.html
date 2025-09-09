@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>
+      Dom
+    </title>
+  </head>
+  <body>
+    <p>
+      Youtube Subscribe Button
+    </p>
+    <button class="subscribe-button" onclick="
+    subscribeButton();
+    ">Subscribe</button>
+    <br>
+    <br>
+    <br>
+    <p>
+      Rock Paper Scissors
+    </p>
+    <p><a href="./09-rock-paper-scissors-dom.html">Click here</a></p>
+    <br>
+    <br>
+    <p>
+      Amazon Shipping Calculator
+    </p> 
+    <p>
+      Orders under $40 = +$10 shipping.
+    </p> 
+    <p>
+      Orders over $40 = FREE shipping.
+    </p>
+    <p>
+      <input type="number" placeholder="Cost of Order" class="js-product-cost" onkeydown="
+      handleCostKeyDown(event);
+        ">
+      <button class="js-calculate-button" onclick="
+      calculateCost();
+      ">Calculate</button>
+    </p>
+    <p class="js-result"></p>
+
+
+     <script>
+      function handleCostKeyDown(event){
+        if(event.key==='Enter'){
+        calculateCost();
+        }
+      }
+      
+      function subscribeButton(){
+        const jsSubscribeElement=document.querySelector('.subscribe-button');
+          if(jsSubscribeElement.innerHTML==='Subscribe'){
+        jsSubscribeElement.innerHTML='Subscribed';
+        }
+          else{
+        jsSubscribeElement.innerHTML='Subscribe';
+        }
+      }
+
+      function calculateCost(){
+        let costPriceElem=Number((document.querySelector('.js-product-cost').value));
+        if(costPriceElem<40){
+          document.querySelector('.js-result').innerHTML=`$${costPriceElem+10}`;
+        }
+        else{
+          document.querySelector('.js-result').innerHTML=`$${costPriceElem}`;
+        }
+      }
+       
+
+      
+     
+     
+
+    </script>
+  </body>
+</html>

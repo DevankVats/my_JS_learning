@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>
+      Dom with css
+    </title>
+    <style>
+      body{
+        font-family: Arial;
+      }
+      .subscribe-button-css{
+        background-color: black;
+        color: white;
+        padding: 10px 15px;
+        border:none;
+        border-radius: 50px;
+        font-weight: bold;
+        cursor: pointer;
+        margin-bottom: 30px;;
+      }
+      .is-subscribed{
+        background-color: rgb(240,240,240);
+        color: black;
+      }
+
+      .product-cost{
+        border: 1px solid grey;
+        border-radius: 2px;
+        padding:10px;
+        font-size: 15px;
+      }
+      
+      .calculate-button{
+        background-color: green;
+        color: white;
+        font-weight: 700px;
+        padding: 11px 15px;
+        border:none;
+        font-size: 15px;
+        cursor: pointer;
+      }
+
+      .result{
+        margin-bottom: 55px;
+      }
+
+    </style>
+  </head>
+  <body>
+    <p class="youtube-para">
+      Youtube Subscribe Button
+    </p>
+    <button class="subscribe-button subscribe-button-css" onclick="
+    subscribeButton();
+    ">Subscribe</button>
+
+    <p>
+      Amazon Shipping Calculator
+    </p> 
+    <p>
+      Orders under $40 = +$10 shipping.
+    </p> 
+    <p>
+      Orders over $40 = FREE shipping.
+    </p>
+    <p>
+      <input type="text" placeholder="Cost of Order" class="js-product-cost product-cost" onkeydown="
+      handleCostKeyDown(event);
+        ">
+      <button class="js-calculate-button calculate-button"  onclick="
+      calculateCost();
+      ">Calculate</button>
+    </p>
+    <p class="js-result result"></p>
+    
+    <p>
+      Rock Paper Scissors
+    </p>
+    <p><a href="./10-rock-paper-scissors-dom.html">Click here</a></p>
+    <br>
+    <br>
+    
+
+
+     <script>
+      function handleCostKeyDown(event){
+        if(event.key==='Enter'){
+        calculateCost();
+        }
+      }
+      
+      function subscribeButton(){
+        const jsSubscribeElement=document.querySelector('.subscribe-button');
+          if(jsSubscribeElement.innerHTML==='Subscribe'){
+        jsSubscribeElement.innerHTML='Subscribed';
+        jsSubscribeElement.classList.add('is-subscribed');
+        }
+          else{
+        jsSubscribeElement.innerHTML='Subscribe';
+        jsSubscribeElement.classList.remove('is-subscribed');
+
+        }
+      }
+
+      function calculateCost(){
+        let costPriceElem=Number((document.querySelector('.js-product-cost').value));
+        if(costPriceElem<40){
+          document.querySelector('.js-result').innerHTML=`$${costPriceElem+10}`;
+        }
+        else{
+          document.querySelector('.js-result').innerHTML=`$${costPriceElem}`;
+        }
+      }
+       
+
+      
+     
+     
+
+    </script>
+  </body>
+</html>

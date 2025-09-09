@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>
+      Dom
+    </title>
+  </head>
+  <body>
+    <button>hello</button>
+    <button class="js-button">second-button</button>
+    <!-- dom is a in-built function in js.
+    it is used to change the appearence of the web-page.
+    it combines both jVscript and html together and gives control to js.
+    every html element is a object in js. -->
+
+     <script>
+      // document.body.innerHTML='hi';
+      // document.body.innerHTML='<button>Hello Motto</button> <p>this is my para</p>';
+      // document.title='dom manipulation';
+      // console.log(document.body);
+      // console.log(document.title);
+      // console.log(typeof document.body);
+      // console.log(document.body.innerHTML);
+      console.log(document.querySelector('button'));
+      console.log(document.querySelector('button').innerHTML);
+      document.querySelector('button')
+       .innerHTML='hey buddy';
+       const jsElement= (document.querySelector('.js-button'));
+       console.log(jsElement);
+
+    </script>
+  </body>
+</html>

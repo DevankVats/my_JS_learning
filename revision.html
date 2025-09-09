@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<head>
+  <title>
+
+  </title>  
+</head>
+<body>
+  <p>
+    to do list-1
+  </p>
+  <input type="text" placeholder="enter task" class="task">
+  <button onclick="
+  addTask();
+  
+  
+  ">
+    add
+  </button>
+  <div class="taskAssign">
+
+  </div>
+  <script>
+    
+    let task=['make dinner','eat dinner'];
+    renderTodo();
+    function addTask(){
+    let taskName=document.querySelector('.task').value;
+    task.push(taskName);
+    
+    document.querySelector('.taskAssign').innerHTML='';
+    renderTodo();
+    }
+
+    
+    function renderTodo(){
+      let toDoTask='';
+      for(i=0;i<task.length;i++){
+        let taskName=task[i];
+        let assign=`<p>${taskName}</p>`;
+        toDoTask+=assign;
+        
+      }
+      document.querySelector('.taskAssign').innerHTML=toDoTask;
+
+
+      
+    }
+    
+
+  </script>
+</body>
